@@ -21,7 +21,7 @@ implementation that wraps PTXprint; this repo wraps Scripture App Builder).
 
 ## Discipline
 
-- `AGENTS.md` is read on startup; `oddkit_time` first call; first turn fetches
+- `AGENTS.md` is read on startup; `oddkit execute{action:time}` first call; first turn fetches
   `klappy://canon/bootstrap/model-operating-contract`.
 - **Mode: planning.** Ask yourself questions liberally; record assumptions
   explicitly. Do not enter execution mode.

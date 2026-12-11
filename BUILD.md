@@ -74,7 +74,7 @@ to a new container instance which pulls the new image.
 ### Canon-only changes (`canon/`, `*.md`)
 
 No deploy effect. Canon is served by `oddkit` MCP at agent runtime, not by
-this Worker. Push to main and the next session's `oddkit_search` against
+this Worker. Push to main and the next session's `oddkit execute{action:search}` against
 `knowledge_base_url=https://github.com/klappy/appbuilder-mcp` will see the
 change (subject to oddkit's own caching).
 

@@ -37,7 +37,7 @@ What I have not verified, I will not imply.
 
 ## The Time Rule
 
-`oddkit_time` is the **first call of every turn**, before any reasoning or
+`oddkit execute{action:time}` is the **first call of every turn**, before any reasoning or
 other tool call. Pass the prior turn's `server_time` as `reference`. The
 model has no native clock; never substitute inference for observation.
 Authority: `klappy://canon/observations/time-blindness-axiom-violation`.
