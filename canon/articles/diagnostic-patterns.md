@@ -272,7 +272,7 @@ those fixtures, suspect shape before suspecting SAB.
   viable: `{name, package, bible_source}`, no icons, no keystore,
   no PWA flag) to isolate the failing dimension.
 - Encode the new pattern as a candidate addition to this article via
-  `oddkit_encode` so a future session can append it.
+  `oddkit execute{action:encode}` so a future session can append it.
 
 ## Cross-references
 

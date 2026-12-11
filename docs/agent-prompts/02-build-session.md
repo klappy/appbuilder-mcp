@@ -18,7 +18,7 @@ Definition of Done is met. One gap per branch per PR, in priority order.
 
 ## Discipline
 
-- `AGENTS.md` is read on startup; `oddkit_time` first call; first turn fetches
+- `AGENTS.md` is read on startup; `oddkit execute{action:time}` first call; first turn fetches
   `klappy://canon/bootstrap/model-operating-contract`.
 - **Mode: execution.** Make calls, document assumptions, proceed. No
   clarifying questions — there is no operator. Reversion is allowed but must
@@ -33,7 +33,7 @@ Definition of Done is met. One gap per branch per PR, in priority order.
 ## Per-gap loop
 
 1. Pick the highest-priority open row from `docs/parity-matrix.md`.
-2. Preflight: `oddkit_preflight(input="<gap description>")`.
+2. Preflight: `execute({ action: "preflight", input: "<gap description>" })`.
 3. Branch, implement, commit.
 4. Push, open PR titled `feat(<area>): close parity row <ID>`.
 5. Append to `docs/work-log.md`: timestamp, gap, PR link, assumptions, canon

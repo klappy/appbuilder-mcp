@@ -15,7 +15,7 @@ findings file with an explicit disposition.
 
 ## Discipline
 
-- `AGENTS.md` is read on startup; `oddkit_time` first call; first turn fetches
+- `AGENTS.md` is read on startup; `oddkit execute{action:time}` first call; first turn fetches
   `klappy://canon/bootstrap/model-operating-contract`.
 - **Mode: validation.** You review artifacts; you do not modify them. Fixes
   belong to a follow-up iteration session, not to this one.
